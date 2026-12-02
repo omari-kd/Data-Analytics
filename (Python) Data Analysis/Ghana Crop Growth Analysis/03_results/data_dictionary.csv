@@ -1,0 +1,15 @@
+column,meaning
+crop,Crop name as given by FAOSTAT
+year,Year of the record
+area_harvested_ha,"Land harvested, in hectares"
+production_t,"Amount produced, in tonnes"
+yield_kg_per_ha,"Yield as reported by FAOSTAT, in kilograms per hectare"
+flag_area,FAO flag for area
+flag_production,FAO flag for production
+flag_yield,FAO flag for yield
+complete_triplet,"True when area, production and yield all have a value"
+yield_check_kg_per_ha,"Production divided by area, times 1,000 (our own check)"
+yield_mismatch_gt1pct,True when reported yield and our check differ by more than 1%
+all_official,True when all three flags are A (official)
+eligible_36y,True when the crop has at least 36 years of production values
+top10_by_mean_production,True for the ten largest crops
